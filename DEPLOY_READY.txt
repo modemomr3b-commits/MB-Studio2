@@ -1,0 +1,3 @@
+Frontend: Vercel
+Backend: Render/Railway
+Database: MongoDB Atlas
